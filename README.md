@@ -2,8 +2,6 @@
 
 > A full-stack web application designed to provide an efficient, scalable, and user-friendly solution for modern users.
 
-
-
 # 📖 Overview
 
 MajorProject2 is a full-stack application built to solve real-world problems through a modern web interface and a scalable backend architecture. The project emphasizes responsive design, secure authentication, efficient database management, and seamless user experience.
