@@ -3,7 +3,6 @@
 > A full-stack web application designed to provide an efficient, scalable, and user-friendly solution for modern users.
 
 
----
 
 # 📖 Overview
 
