@@ -7,7 +7,6 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 
 
 # ✨ Features
-
 - 🔐 User Authentication
 - 👤 User Profile Management
 - 📊 Interactive Dashboard
@@ -20,7 +19,6 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 ---
 
 # 🛠️ Tech Stack
-
 ### Frontend
 
 - React.js
