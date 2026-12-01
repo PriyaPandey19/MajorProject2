@@ -28,17 +28,14 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 - React Router
 
 ### Backend
-
 - Node.js
 - Express.js
 
 ### Database
-
 - MongoDB
 - Mongoose
 
 ### Authentication
-
 - JWT
 - bcrypt
 
