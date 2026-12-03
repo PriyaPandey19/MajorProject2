@@ -36,7 +36,7 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 - JWT
 - bcrypt
 
----
+
 
 # 📂 Project Structure
 
