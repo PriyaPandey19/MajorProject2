@@ -73,7 +73,6 @@ git clone https://github.com/PriyaPandey19/MajorProject2.git
 ```bash
 cd MajorProject2
 ```
-
 ## Install Dependencies
 
 ### Backend
