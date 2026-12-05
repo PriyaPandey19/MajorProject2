@@ -11,7 +11,6 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 - 📱 Responsive Design
 - ⚡ Fast Performance
 - 🔒 Secure API Integration
-  
 # 🛠️ Tech Stack
 ### Frontend
 
