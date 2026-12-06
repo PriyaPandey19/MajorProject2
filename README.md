@@ -53,13 +53,11 @@ MajorProject2/
 ```
 
 # ⚙️ Installation
-
 ## Clone Repository
 
 ```bash
 git clone https://github.com/PriyaPandey19/MajorProject2.git
 ```
-
 ```bash
 cd MajorProject2
 ```
