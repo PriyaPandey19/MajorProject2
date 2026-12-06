@@ -52,8 +52,6 @@ MajorProject2/
 └── README.md
 ```
 
----
-
 # ⚙️ Installation
 
 ## Clone Repository
