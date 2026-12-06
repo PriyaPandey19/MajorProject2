@@ -13,8 +13,6 @@ MajorProject2 is a full-stack application built to solve real-world problems thr
 - 🔒 Secure API Integration
 # 🛠️ Tech Stack
 ### Frontend
-
-
 - React.js
 - Tailwind CSS
 - JavaScript
