@@ -106,8 +106,6 @@ Add screenshots of:
 - User Profile
 - Responsive View
 
----
-
 # 🔄 Application Workflow
 
 ```
